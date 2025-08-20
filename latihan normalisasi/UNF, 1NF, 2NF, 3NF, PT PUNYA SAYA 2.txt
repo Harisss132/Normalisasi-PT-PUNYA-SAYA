@@ -1,0 +1,33 @@
+INI ADALAH UNF PT PUNYA SAYA
+
+Nama pembeli,kode pembeli,almat pembeli, no.penjualan,tglfraktur,jenispenjualan,kodeJP {kodebarang,namabarang,kuantitas,satuan,harga,jumlah,total,bayar,sisabayar,kembalian}bagian,namakry,kodekry,namapenerima
+
+
+
+
+INI ADALAH 1NF PT PUNYA SAYA	
+namapembeli + @kodepembeli + alamatpembeli + @nopenjualan + tglpenjualan + jenispenjualan + @kodejp + @kodebarang + namabarang + kuantitas + satuan + Harga + bagian + namakry + @kodekry + namapenerima + telpPembeli + telpKary + AlamatKry + kodeBagian
+
+
+
+
+INI ADALAH 2NF PT PUNYA SAYA
+trHeadPenjualan=
+@no faktur + kodepembeli + namapembeli + alamatpembeli + telpPembeli + @nopenjualan + jenispenjualan + tglpenjualan + @kodejp + @kodeBagian + Bagian + @kodeKryw + namaKryw + telpKryw + AlamatKryw + namaPenerima
+
+trDetaailPenjualan=
+@kodebarang + @nofaktur + kuantitas
+
+msBarang=
+@kodebarang + kodejenbar + namabarang + + jenisbarang + Harga
+
+
+INI ADALAH 3NF PT PUNYA SAYA
+mscustomer = @kodepembeli + namapembeli + alamatpembeli + telpPembeli 
+msKaryawan = @kodeKryw + namakryw + telpkryw + alamatkryw + #kodebagian
+msbagian = @kodebagian + bagian
+msbarang = @kodebarang + #kodejenbar + satuan + namabarang + Harga
+msjenisbarang = @kodejenbar + jenisbarang
+msjenispenjualan = @kodejenpel + namajenpel
+trHeadpenjualan = @kodepenjualan + tanggal + #jenispenjualan + namapenerima+ #kodepembeli + #kodekryw
+trdetailpenjualan = #kodepenjualan + #kodebarang + kuantitas
